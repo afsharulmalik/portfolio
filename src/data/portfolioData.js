@@ -1,6 +1,6 @@
 export const profileData = {
-  name: "AFSHARUL MALIK",
-  shortBrand: "AFSHARUL",
+  name: "MD AFSHARUL MALIK",
+  shortBrand: "AFSHARUL MALIK",
   role: "Aspiring Software Engineer",
   email: "afsharulmalik@gmail.com",
   location: "Lucknow, Uttar Pradesh, India",
@@ -96,9 +96,9 @@ export const statsData = [
     sub: "LeetCode & GeeksforGeeks (SQL 50 Badge)"
   },
   {
-    value: "02+",
+    value: "03+",
     label: "Featured Projects",
-    sub: "Full-Stack Java, Spring Boot & React"
+    sub: "Full-Stack Java, Spring Boot MySQL & React"
   },
   {
     value: "04",
@@ -108,7 +108,7 @@ export const statsData = [
   {
     value: "2027",
     label: "Graduation Year",
-    sub: "BTech CSE · 7.5 CGPA · GOEL ITM"
+    sub: "BTech CSE · AKTU Lucknow"
   }
 ];
 

@@ -25,15 +25,16 @@ const ContactCTA = () => {
   return (
     <section id="contact" className="border-b border-white/10 py-20 md:py-28">
       <div className="mx-auto max-w-4xl px-6 text-center">
-        <p className="font-mono-code text-xs uppercase tracking-[0.25em] text-[#0EA5E9]">
+        <p className="font-mono-code text-xs uppercase tracking-[0.25em] text-[#FA1F04]">
           Get in Touch
         </p>
         <h2 className="font-display mt-3 text-4xl font-bold text-[#E7E7E7] sm:text-5xl">
           Let&apos;s Bring Your Ideas to Life
         </h2>
         <p className="mx-auto mt-4 max-w-xl text-sm text-[#A9AAAB] md:text-base">
-          Enter your email below and hit submit to send a direct message to{' '}
-          <span className="text-[#E7E7E7]">{profileData.email}</span>.
+          Enter your email below and hit submit. 
+          {/* to send a direct message to{' '} */}
+          {/* <span className="text-[#E7E7E7]">{profileData.email}</span>. */}
         </p>
 
         <form

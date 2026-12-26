@@ -1,6 +1,8 @@
+
 import React from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import SkillsStrip from './components/SkillsStrip';
 import Journey from './components/Journey';
 import WhatICanDo from './components/WhatICanDo';
 import Stats from './components/Stats';
@@ -13,8 +15,10 @@ function App() {
   return (
     <div className="min-h-screen bg-[#030302] text-[#E7E7E7]">
       <Navbar />
+
       <main>
         <Hero />
+        <SkillsStrip />
         <Journey />
         <WhatICanDo />
         <Stats />
@@ -40,6 +44,7 @@ function App() {
         <BehindTheCode />
         <ContactCTA />
       </main>
+
       <Footer />
     </div>
   );
