@@ -60,7 +60,7 @@ const SkillsStrip = () => {
       <div className="skills-strip relative mx-auto flex min-h-[190px] w-full max-w-[1600px] items-center justify-center sm:min-h-[230px]">
 
         {/* Orange strap — tilted left */}
-        <div className="absolute left-1/2 top-1/2 z-10 w-[115%] -translate-x-1/2 -translate-y-1/2 -rotate-[4deg] overflow-hidden border-y border-[#FA1F04] bg-[#FA1F04] py-4 sm:py-5">
+        <div className="absolute left-1/2 top-1/2 z-10 w-[115%] -translate-x-1/2 -translate-y-1/2 -rotate-[4deg] overflow-hidden border-y border-[#F97316] bg-[#FA1F04] py-4 sm:py-5">
           <div className="skills-strip-left flex w-max">
             {[...firstRow, ...firstRow].map((item, index) => (
               <span

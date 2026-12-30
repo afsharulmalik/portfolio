@@ -13,7 +13,7 @@ const Navbar = () => {
           href="#top"
           className="shrink-0 font-display text-xl font-bold tracking-wider text-[#F5F5F5] transition-colors hover:text-white"
         >
-          {profileData.shortBrand}
+          {profileData.name}
           <span className="text-[#F97316]">.</span>
         </a>
 
